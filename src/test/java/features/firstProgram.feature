@@ -32,6 +32,8 @@ Examples:
 | Username | Password |
 | debitusr | 0123     |
 | creditusr| 4567     |
+| credbeduser | 8778 |     
+| credbeduser2 | 8758 |
 
 @RegressionTest
 Scenario: RSA register page sign up
